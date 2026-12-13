@@ -1,0 +1,1 @@
+{ "name": "webaa-indirici", "version": "1.0.0", "license": "MIT", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=20" } }
